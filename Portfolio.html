@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hira Mohsin | Computer Science Portfolio</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f4f6fb;
+    --text: #172040;
+    --muted: #4d5775;
+    --accent: #3346c8;
+    --card: #ffffff;
+    --line: #d5dbee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #101633;
+      --text: #eef0fb;
+      --muted: #b4bbd9;
+      --accent: #9aa8ff;
+      --card: #19214a;
+      --line: #313b6e;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 850px; margin: 0 auto; padding: 0 20px; }
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; flex-wrap: wrap; gap: 18px; padding-block: 14px; }
+  a { color: var(--accent); }
+  nav a { text-decoration: none; font-weight: 600; }
+  header { padding: 70px 0 50px; }
+  h1 { font-size: clamp(2.6rem, 10vw, 5rem); line-height: 1.05; letter-spacing: -0.02em; }
+  header p { font-size: 1.2rem; color: var(--muted); margin-top: 12px; }
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { margin-bottom: 16px; font-size: 1.6rem; }
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+  .skills li { border: 1px solid var(--accent); border-radius: 30px; padding: 5px 16px; }
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+  footer { padding: 24px 0; color: var(--muted); border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header>
+    <h1>Hira Mohsin</h1>
+    <p>Student of Computer Science</p>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am a Computer Science student who enjoys programming, solving problems and building websites. I am always keen to learn new technologies.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>C++</li>
+      <li>Python</li>
+      <li>Problem solving</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="project">
+        <h3>Portfolio website</h3>
+        <p>A responsive personal website made with HTML and CSS.</p>
+      </article>
+      <article class="project">
+        <h3>Student management system</h3>
+        <p>A program to add, search and update student records.</p>
+      </article>
+      <article class="project">
+        <h3>Calculator</h3>
+        <p>A simple program for basic arithmetic operations.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>BS Computer Science</strong><br>Your University Name, 2024 to present</p>
+  </section>
+
+  <section id=
